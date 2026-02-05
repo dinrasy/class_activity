@@ -1,0 +1,50 @@
+  225  ls
+  226  cd ..
+  227  cd script_lab/
+  228  ls
+  229  cd ..
+  230  cd Lab9
+  231  ls
+  232  cd ..
+  233  cd ~
+  234  mkdir class_activity1
+  235  cd class_activity1
+  236  /home/yourname/class_activity1
+  237  nano print_syscall_linux.c
+  238  gcc print_syscall_linux.c -o print_linux
+  239  sudo apt install gcc
+  240  gcc print_syscall_linux.c -o print_linux
+  241  sudo apt install gcc
+  242  sudo apt update
+  243  sudo apt --fix-broken install
+  244  sudo apt clean
+  245  sudo apt autoclean
+  246  sudo apt install build-essential
+  247  cd ~/class_activity1
+  248  gcc print_syscall_linux.c -o print_linux
+  249  ./print_linux
+  250  clear
+  251  cd
+  252  clear
+  253  cd ~/class_activity1
+  254  gcc print_syscall_linux.c -o print_linux
+  255  ./print_linux
+  256  cd
+  257  ls
+  258  rm -r class_activity1/
+  259  ls
+  260  clear
+  261  cd ~
+  262  mkdir -p class_activity1
+  263  cd class_activity1
+  264  nano print_syscall_linux.c
+  265  gcc print_syscall_linux.c -o print_linux
+  266  ./print_linux
+  267  nano result.txt
+  268  nano copyfilesyscall.c
+  269  gcc copyfilesyscall.c -o copyfile
+  270  ./copyfile
+  271  ls
+  272  cat result.txt
+  273  cat copyresult.txt
+  274  history | tail -n 50 > /home/rasy/class_activity1/syscall_commands_history.txt

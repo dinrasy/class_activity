@@ -1,0 +1,15 @@
+  269  gcc copyfilesyscall.c -o copyfile
+  270  ./copyfile
+  271  ls
+  272  cat result.txt
+  273  cat copyresult.txt
+  274  history | tail -n 50 > /home/rasy/class_activity1/syscall_commands_history.txt
+  275  cat syscall_commands_history.txt
+  276  cd ~
+  277  mkdir class_activity2
+  278  cd class_activity2
+  279  nano forkchild.c
+  280  gcc -o forkchild forkchild.c
+  281  ./forkchild > result_forkchild.txt
+  282  cat result_forkchild.txt
+  283  history | tail -n 15 > command_used_forkchild.txt
